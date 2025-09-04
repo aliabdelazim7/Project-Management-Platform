@@ -1,6 +1,6 @@
 # 🚀 Netlify Deployment - Production Build
 
-This folder contains the production build of your Project Management Platform ready for Netlify deployment.
+This folder contains the updated production build of your Project Management Platform ready for Netlify deployment.
 
 ## 📁 Contents
 
@@ -56,6 +56,13 @@ Once deployed, your site will be available at:
 2. Configure environment variables
 3. Test authentication and features
 4. Set up custom domain (optional)
+
+## 🔄 What's Updated
+
+- Latest frontend build with all recent changes
+- Optimized JavaScript and CSS bundles
+- All authentication fixes included
+- Production-ready for deployment
 
 ---
 
